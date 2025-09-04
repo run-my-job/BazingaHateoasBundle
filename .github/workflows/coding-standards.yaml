@@ -1,17 +1,10 @@
 name: "Coding Standards"
 
-on:
-  pull_request:
-    branches:
-      - master
-  push:
-    branches:
-      - master
-
+on: push
 jobs:
   coding-standards:
     name: "Coding Standards"
-    runs-on: "ubuntu-24.04"
+    runs-on: "puzl-ubuntu-24.04"
 
     strategy:
       matrix:

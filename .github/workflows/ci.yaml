@@ -1,17 +1,10 @@
 name: CI
 
-on:
-  pull_request:
-    branches:
-      - "master"
-  push:
-    branches:
-      - "master"
-
+on: push
 jobs:
   phpunit:
     name: "PHPUnit"
-    runs-on: "ubuntu-24.04"
+    runs-on: "puzl-ubuntu-24.04"
 
     strategy:
       fail-fast: false
